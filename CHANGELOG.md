@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.1
+
+- Updated the starter to Vite+ 1.8.0, with matching Vitest 5.1.1 and Vite core versions.
+- Updated Effect, the Effect TypeScript patcher, and the React compiler toolchain.
+- Enforced the unstable Effect API allowlist during API typechecking.
+
 ## 0.5.0
 
 ### Breaking
