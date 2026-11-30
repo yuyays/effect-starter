@@ -13,12 +13,12 @@ catalog:
   "@effect/sql-pg": "^4.1.7"
   "@effect/vitest": "4.1.7"
   # Vitest's browser provider matches the Vitest override below.
-  "@vitest/browser-playwright": "5.1.0"
+  "@vitest/browser-playwright": "5.1.1"
   effect: "^4.1.7"
   playwright: "1.65.1"
   # Use the core version bundled by Vite+ across the workspace.
-  vite: "npm:@voidzero-dev/vite-plus-core@8.3.8000"
-  vite-plus: "1.7.0"
+  vite: "npm:@voidzero-dev/vite-plus-core@8.3.8001"
+  vite-plus: "1.8.0"
 minimumReleaseAge: 1440
 allowBuilds:
   "@parcel/watcher": true
@@ -26,9 +26,9 @@ allowBuilds:
   msgpackr-extract: true
 overrides:
   "vite@*": "catalog:"
-  "vitest@*": 5.1.0
+  "vitest@*": 5.1.1
 
 # Allow the Vite+ core version used by the catalog alias.
 peerDependencyRules:
   allowedVersions:
-    vite: "8.3.8000"
+    vite: "8.3.8001"
