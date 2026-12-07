@@ -174,23 +174,23 @@ settings:
 catalogs:
   default:
     '@effect/atom-react':
-      specifier: 4.1.7
-      version: 4.1.7
+      specifier: 4.2.0
+      version: 4.2.0
     '@effect/platform-node':
-      specifier: ^4.1.7
-      version: 4.1.7
+      specifier: ^4.2.0
+      version: 4.2.0
     '@effect/sql-pg':
-      specifier: ^4.1.7
-      version: 4.1.7
+      specifier: ^4.2.0
+      version: 4.2.0
     '@effect/vitest':
-      specifier: 4.1.7
-      version: 4.1.7
+      specifier: 4.2.0
+      version: 4.2.0
     '@vitest/browser-playwright':
       specifier: 5.1.1
       version: 5.1.1
     effect:
-      specifier: ^4.1.7
-      version: 4.1.7
+      specifier: ^4.2.0
+      version: 4.2.0
     playwright:
       specifier: 1.65.1
       version: 1.65.1
@@ -223,16 +223,16 @@ importers:
     dependencies:
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.1.7(effect@4.1.7)(redis@6.3.0)
+        version: 4.2.0(effect@4.2.0)(redis@6.3.0)
       '@effect/sql-pg':
         specifier: 'catalog:'
-        version: 4.1.7(effect@4.1.7)
+        version: 4.2.0(effect@4.2.0)
       drizzle-orm:
         specifier: 1.0.0-rc.6
-        version: 1.0.0-rc.6(@effect/sql-pg@4.1.7(effect@4.1.7))(@types/pg@8.23.1)(effect@4.1.7)(pg@8.23.1)(zod@4.6.5)
+        version: 1.0.0-rc.6(@effect/sql-pg@4.2.0(effect@4.2.0))(@types/pg@8.23.1)(effect@4.2.0)(pg@8.23.1)(zod@4.6.5)
       effect:
         specifier: 'catalog:'
-        version: 4.1.7
+        version: 4.2.0
       pg:
         specifier: ^8.23.1
         version: 8.23.1
@@ -242,7 +242,7 @@ importers:
         version: link:../../packages/contracts
       '@effect/vitest':
         specifier: 'catalog:'
-        version: 4.1.7(effect@4.1.7)(vitest@5.1.1)
+        version: 4.2.0(effect@4.2.0)(vitest@5.1.1)
       '@types/node':
         specifier: ^26.6.11
         version: 26.6.11
@@ -251,7 +251,7 @@ importers:
         version: 8.23.1
       drizzle-kit:
         specifier: 1.0.0-rc.6
-        version: 1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-pg@4.1.7(effect@4.1.7))(@types/pg@8.23.1)(effect@4.1.7)(pg@8.23.1)(zod@4.6.5))
+        version: 1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-pg@4.2.0(effect@4.2.0))(@types/pg@8.23.1)(effect@4.2.0)(pg@8.23.1)(zod@4.6.5))
       esbuild:
         specifier: 0.28.2
         version: 0.28.2
@@ -266,7 +266,7 @@ importers:
         version: link:../../packages/contracts
       '@effect/atom-react':
         specifier: 'catalog:'
-        version: 4.1.7(effect@4.1.7)(react@19.3.1)(scheduler@0.28.0)
+        version: 4.2.0(effect@4.2.0)(react@19.3.1)(scheduler@0.28.0)
       '@radix-ui/react-slot':
         specifier: ^1.5.0
         version: 1.5.0(@types/react@19.3.3)(react@19.3.1)
@@ -287,7 +287,7 @@ importers:
         version: 2.1.1
       effect:
         specifier: 'catalog:'
-        version: 4.1.7
+        version: 4.2.0
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -345,17 +345,17 @@ importers:
     dependencies:
       '@effect/platform-node':
         specifier: 'catalog:'
-        version: 4.1.7(effect@4.1.7)(redis@6.3.0)
+        version: 4.2.0(effect@4.2.0)(redis@6.3.0)
       '@effect/sql-pg':
         specifier: 'catalog:'
-        version: 4.1.7(effect@4.1.7)
+        version: 4.2.0(effect@4.2.0)
       effect:
         specifier: 'catalog:'
-        version: 4.1.7
+        version: 4.2.0
     devDependencies:
       '@effect/vitest':
         specifier: 'catalog:'
-        version: 4.1.7(effect@4.1.7)(vitest@5.1.1)
+        version: 4.2.0(effect@4.2.0)(vitest@5.1.1)
       '@types/node':
         specifier: ^26.6.11
         version: 26.6.11
@@ -367,7 +367,7 @@ importers:
     dependencies:
       effect:
         specifier: 'catalog:'
-        version: 4.1.7
+        version: 4.2.0
     devDependencies:
       vite-plus:
         specifier: 'catalog:'
@@ -393,7 +393,7 @@ importers:
         version: link:../../../contracts
       '@effect/atom-react':
         specifier: 'catalog:'
-        version: 4.1.7(effect@4.1.7)(react@19.3.1)(scheduler@0.28.0)
+        version: 4.2.0(effect@4.2.0)(react@19.3.1)(scheduler@0.28.0)
       '@radix-ui/react-slot':
         specifier: ^1.5.0
         version: 1.5.0(@types/react@19.3.3)(react@19.3.1)
@@ -414,7 +414,7 @@ importers:
         version: 2.1.1
       effect:
         specifier: 'catalog:'
-        version: 4.1.7
+        version: 4.2.0
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -552,30 +552,30 @@ packages:
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@effect/atom-react@4.1.7':
-    resolution: {integrity: sha512-DDyKohcd4NsdHygwNW2BPzqoR4axSocMOhwQN2rEHfMYKo6EqpRcAsoFRs+rkyHp7YasFcYI8KyasW2sQhvQDQ==}
+  '@effect/atom-react@4.2.0':
+    resolution: {integrity: sha512-nOax5yBTt7wPDx5D5+IfmIphpLJE6zchpBZy2EMgKG46M9b8o3apcbegSOfL5SNb8xrzHA+fzIfSNiuQTi5nsA==}
     peerDependencies:
-      effect: ^4.1.7
+      effect: ^4.2.0
       react: '>=19.0.0 <20.0.0'
       scheduler: '>=0.25.0 <0.29.0'
 
-  '@effect/platform-node-shared@4.1.7':
-    resolution: {integrity: sha512-EDnlB5zL6EW0ahVAeQAUtpuMHc/0yruMLKBsX3nC4Zn3PuG4McWv2A6Rvdk2OUSFM/OFTCclt3sKWNCvk3pEUw==}
+  '@effect/platform-node-shared@4.2.0':
+    resolution: {integrity: sha512-jDUwIMXXv+K0cGVg/3P/rFeDNbmPZw1gMwLBXIl8YWo4tExNtE2BI6fSpiFG2ivF8vQ80ee9IZZ0D2YMoTXIEg==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: ^4.1.7
+      effect: ^4.2.0
 
-  '@effect/platform-node@4.1.7':
-    resolution: {integrity: sha512-+hWmfkd5QtfeDKdCnyf+Vs/XK6lnNCfwXWMXWb6YOAyhAQC6qBvHNR5Tx6Lkk8l33eL8xAalHexXF64jL8ABiQ==}
+  '@effect/platform-node@4.2.0':
+    resolution: {integrity: sha512-WkG7WrPHMqwt4qEZJ7areQD3jrCqErPsfcwpi/qqgC2aw5ylkIf5iabNxKxzVyyqkkrM6Dmp5BKwZZ+9SXQKHw==}
     engines: {node: '>=22.19.0'}
     peerDependencies:
-      effect: ^4.1.7
+      effect: ^4.2.0
       redis: '>=5.1.0 <7.0.0'
 
-  '@effect/sql-pg@4.1.7':
-    resolution: {integrity: sha512-rVt9TItjhfxC7IURYpSD7J9tq4Ylvd2WgJO5zqMecnps4TgFjsUIAg+/T87dwLjV0nLlhKexlfpRAxrOEt4jhg==}
+  '@effect/sql-pg@4.2.0':
+    resolution: {integrity: sha512-NDVY4mmoD3xU2QYH7lfafWYPRkAKwsIJWjEY1bEl0FybMqrjDBs+/P2jxbSpH9yoPu7Luq8/E9b+4sAefelTzQ==}
     peerDependencies:
-      effect: ^4.1.7
+      effect: ^4.2.0
 
   '@effect/tsgo-darwin-arm64@0.74.1':
     resolution: {integrity: sha512-t4+bXeD8Fzesm2achI/SX3N5K3bId6SFXpOc3fxdmXBASLu0pPAuZlOK6hsI3bsUvezrf3UmixU7Q718Tllveg==}
@@ -616,10 +616,10 @@ packages:
     resolution: {integrity: sha512-SGfx5zK3mMRDxe5Meli8saW07eQPJTwPhUgFsZ+8uNqWLuHoCHK7Xc2Mv0VWc2X0Z/0YDgwdvwx6bgAsxqxPtw==}
     hasBin: true
 
-  '@effect/vitest@4.1.7':
-    resolution: {integrity: sha512-4Rj7db3Zol7HtCkuQ2KZ26KrbIWIKAS2rpvH5s3drB1sMZh93nSaK6zXZ6EOtMtWl2CM/flz7tJ8ADaMCRHUWw==}
+  '@effect/vitest@4.2.0':
+    resolution: {integrity: sha512-Aifs7PrGY+6tSYrUjHsnWsdA/DY3RmPiwom0kIbF4U7pf3KwVPe5OllrBhUTQabdFiS4+trc76rPbPEwQBWIfA==}
     peerDependencies:
-      effect: ^4.1.7
+      effect: ^4.2.0
       vitest: 5.1.1
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -2496,8 +2496,8 @@ packages:
       zod:
         optional: true
 
-  effect@4.1.7:
-    resolution: {integrity: sha512-8QUe2XO3auHF5r7+bfIDWxyXlLA0sso4Sia1QYP+vrYA7qb3sq1u2eJmhyXGmKc8yZ+TY2SNxPozeMdyKmWing==}
+  effect@4.2.0:
+    resolution: {integrity: sha512-F5lnrhVrAME4UWzeguo4Wi7PEKzWB9hLWa23FU1ZN5j3mY0EgJkLw0Oi+7Xu06IS+ek6Lyhop1lT3mN0+f6yvQ==}
 
   electron-to-chromium@1.5.387:
     resolution: {integrity: sha512-TaxwufTFDufvPEoXdhwVrA3UdFWBeWGkYoJ1K8ldF1xe6gKfth6iRNS5lTQ5JPNOHdGQm8PT1QYKUqFLCiUefQ==}
@@ -3159,6 +3159,18 @@ packages:
       utf-8-validate:
         optional: true
 
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
+    engines: {node: '>=10.0.0'}
+    peerDependencies:
+      bufferutil: ^4.0.1
+      utf-8-validate: '>=5.0.2'
+    peerDependenciesMeta:
+      bufferutil:
+        optional: true
+      utf-8-validate:
+        optional: true
+
   xmlbuilder2@4.0.3:
     resolution: {integrity: sha512-bx8Q1STctnNaaDymWnkfQLKofs0mGNN7rLLapJlGuV3VlvegD7Ls4ggMjE3aUSWItCCzU0PEv45lI87iSigiCA==}
     engines: {node: '>=20.0'}
@@ -3307,34 +3319,34 @@ snapshots:
       fast-wrap-ansi: 0.2.2
       sisteransi: 2.0.0
 
-  '@effect/atom-react@4.1.7(effect@4.1.7)(react@19.3.1)(scheduler@0.28.0)':
+  '@effect/atom-react@4.2.0(effect@4.2.0)(react@19.3.1)(scheduler@0.28.0)':
     dependencies:
-      effect: 4.1.7
+      effect: 4.2.0
       react: 19.3.1
       scheduler: 0.28.0
 
-  '@effect/platform-node-shared@4.1.7(effect@4.1.7)':
+  '@effect/platform-node-shared@4.2.0(effect@4.2.0)':
     dependencies:
       '@types/ws': 8.18.2
-      effect: 4.1.7
-      ws: 8.23.0
+      effect: 4.2.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/platform-node@4.1.7(effect@4.1.7)(redis@6.3.0)':
+  '@effect/platform-node@4.2.0(effect@4.2.0)(redis@6.3.0)':
     dependencies:
-      '@effect/platform-node-shared': 4.1.7(effect@4.1.7)
-      effect: 4.1.7
+      '@effect/platform-node-shared': 4.2.0(effect@4.2.0)
+      effect: 4.2.0
       redis: 6.3.0
       undici: 8.14.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@effect/sql-pg@4.1.7(effect@4.1.7)':
+  '@effect/sql-pg@4.2.0(effect@4.2.0)':
     dependencies:
-      effect: 4.1.7
+      effect: 4.2.0
 
   '@effect/tsgo-darwin-arm64@0.74.1':
     optional: true
@@ -3367,9 +3379,9 @@ snapshots:
       '@effect/tsgo-win32-arm64': 0.74.1
       '@effect/tsgo-win32-x64': 0.74.1
 
-  '@effect/vitest@4.1.7(effect@4.1.7)(vitest@5.1.1)':
+  '@effect/vitest@4.2.0(effect@4.2.0)(vitest@5.1.1)':
     dependencies:
-      effect: 4.1.7
+      effect: 4.2.0
       vitest: 5.1.1(@types/node@26.6.11)(@vitest/browser-playwright@5.1.1)(@vitest/browser-preview@5.1.1)(@vitest/ui@5.1.1)(@voidzero-dev/vite-plus-core@8.3.8001(@types/node@26.6.11)(@volar/typescript@2.4.28(typescript@7.0.2))(@vue/language-core@3.3.14)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)(typescript@7.0.2)(vue-tsc@3.3.14(typescript@7.0.2))(yaml@2.9.1))(happy-dom@21.0.4)
 
   '@esbuild/aix-ppc64@0.28.2':
@@ -4569,19 +4581,19 @@ snapshots:
 
   dom-accessibility-api@0.5.16: {}
 
-  drizzle-kit@1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-pg@4.1.7(effect@4.1.7))(@types/pg@8.23.1)(effect@4.1.7)(pg@8.23.1)(zod@4.6.5)):
+  drizzle-kit@1.0.0-rc.6(drizzle-orm@1.0.0-rc.6(@effect/sql-pg@4.2.0(effect@4.2.0))(@types/pg@8.23.1)(effect@4.2.0)(pg@8.23.1)(zod@4.6.5)):
     optionalDependencies:
-      drizzle-orm: 1.0.0-rc.6(@effect/sql-pg@4.1.7(effect@4.1.7))(@types/pg@8.23.1)(effect@4.1.7)(pg@8.23.1)(zod@4.6.5)
+      drizzle-orm: 1.0.0-rc.6(@effect/sql-pg@4.2.0(effect@4.2.0))(@types/pg@8.23.1)(effect@4.2.0)(pg@8.23.1)(zod@4.6.5)
 
-  drizzle-orm@1.0.0-rc.6(@effect/sql-pg@4.1.7(effect@4.1.7))(@types/pg@8.23.1)(effect@4.1.7)(pg@8.23.1)(zod@4.6.5):
+  drizzle-orm@1.0.0-rc.6(@effect/sql-pg@4.2.0(effect@4.2.0))(@types/pg@8.23.1)(effect@4.2.0)(pg@8.23.1)(zod@4.6.5):
     optionalDependencies:
-      '@effect/sql-pg': 4.1.7(effect@4.1.7)
+      '@effect/sql-pg': 4.2.0(effect@4.2.0)
       '@types/pg': 8.23.1
-      effect: 4.1.7
+      effect: 4.2.0
       pg: 8.23.1
       zod: 4.6.5
 
-  effect@4.1.7: {}
+  effect@4.2.0: {}
 
   electron-to-chromium@1.5.387: {}
 
@@ -5249,6 +5261,8 @@ snapshots:
   ws@8.22.0: {}
 
   ws@8.23.0: {}
+
+  ws@8.23.1: {}
 
   xmlbuilder2@4.0.3:
     dependencies:
