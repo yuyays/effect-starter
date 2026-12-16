@@ -53,7 +53,7 @@
         },
         "overrides": [
           {
-            "include": ["**/*.test.ts", "**/*.spec.ts"],
+            "include": ["**/*.test.ts", "**/*.test.tsx", "**/*.spec.ts", "**/*.spec.tsx"],
             "options": {
               "diagnosticSeverity": {
                 "effectFnOpportunity": "off",
