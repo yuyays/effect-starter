@@ -1,0 +1,69 @@
+{
+  // Effect language-service settings for every package, via tsconfig.base.json.
+  // A tsconfig that sets its own `plugins` replaces this block entirely, so add
+  // options here instead.
+  "compilerOptions": {
+    "plugins": [
+      {
+        "name": "@effect/language-service",
+        "includeSuggestionsInTsc": false,
+        "ignoreEffectWarningsInTscExitCode": true,
+        "ignoreEffectErrorsInTscExitCode": false,
+        "allowedUnstableApis": [
+          "effect/http",
+          "effect/http-api",
+          "effect/reactivity",
+          "effect/sql",
+          "effect/persistence",
+          "@effect/atom-react",
+          "@effect/platform-node",
+          "@effect/sql-pg",
+          "@effect/vitest",
+          "effect/ConfigProvider#fromDotEnv",
+          "effect/FileSystem#FileSystem",
+          "effect/FileSystem#makeNoop",
+          "effect/PlatformError#systemError"
+        ],
+        "effectFn": ["inferred-span", "suggested-span"],
+        "diagnosticSeverity": {
+          "unstableApiUsage": "error",
+          "floatingEffect": "error",
+          "effectFnOpportunity": "error",
+          "tryCatchInEffectGen": "error",
+          "runEffectInsideEffect": "error",
+          "promiseInEffectSuccess": "error",
+          "lazyPromiseInEffectSync": "error",
+          "effectInVoidSuccess": "error",
+          "returnEffectInGen": "error",
+          "scopeInLayerEffect": "error",
+          "leakingRequirements": "error",
+          "unsafeEffectTypeAssertion": "error",
+          "globalErrorInEffectFailure": "error",
+          "globalTimersInEffect": "error",
+          "unknownInEffectCatch": "error",
+          "globalDateInEffect": "error",
+          "abortControllerInEffect": "error",
+          "globalFetchInEffect": "error",
+          "globalRandomInEffect": "error",
+          "cryptoRandomUUIDInEffect": "error",
+          "globalConsoleInEffect": "error",
+          "processEnvInEffect": "error",
+          "globalJsonInEffect": "error",
+          "preferTypedSchemaDecoder": "error"
+        },
+        "overrides": [
+          {
+            "include": ["**/*.test.ts", "**/*.test.tsx", "**/*.spec.ts", "**/*.spec.tsx"],
+            "options": {
+              "diagnosticSeverity": {
+                "effectFnOpportunity": "off",
+                "globalJsonInEffect": "off",
+                "cryptoRandomUUIDInEffect": "off"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

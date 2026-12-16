@@ -15,6 +15,7 @@ const entries = [
   "package.json",
   "pnpm-workspace.yaml",
   "tsconfig.base.json",
+  "tsconfig.effect.json",
   "vite.config.ts",
   "tools",
 ];
