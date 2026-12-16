@@ -1,4 +1,5 @@
 {
+  "extends": "./tsconfig.effect.json",
   "compilerOptions": {
     "target": "ES2024",
     "lib": ["ES2024"],
@@ -18,20 +19,6 @@
     "esModuleInterop": true,
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
-    "resolveJsonModule": true,
-    "plugins": [
-      {
-        "name": "@effect/language-service",
-        "includeSuggestionsInTsc": false,
-        "ignoreEffectWarningsInTscExitCode": true,
-        "allowedUnstableApis": [
-          "effect/http",
-          "effect/http-api",
-          "effect/reactivity",
-          "@effect/atom-react"
-        ],
-        "diagnosticSeverity": { "unstableApiUsage": "error" }
-      }
-    ]
+    "resolveJsonModule": true
   }
 }
