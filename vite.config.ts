@@ -19,6 +19,14 @@ const agentDirectories = [
 
 const testFiles = ["**/*.test.*", "**/*.spec.*"];
 
+// The Effect preset reports most diagnostics as warnings. This repo has no warning level.
+const effectRules = Object.fromEntries(
+  Object.entries(effectRecommended.rules).map(([rule, level]) => [
+    rule,
+    level === "warn" ? "error" : level,
+  ]),
+);
+
 export default defineConfig({
   lint: {
     options: {
@@ -28,7 +36,7 @@ export default defineConfig({
     categories: {
       correctness: "error",
       suspicious: "error",
-      perf: "warn",
+      perf: "error",
     },
     // `prepare` patches Oxlint and the bundled tsrs binary that runs the type-aware Effect rules.
     plugins: [...frontendPlugins, "typescript", "import", "vitest", "effecttsgo"],
@@ -38,7 +46,7 @@ export default defineConfig({
       "./tools/oxlint/anti-slop/effect/index.ts",
     ],
     rules: {
-      ...effectRecommended.rules,
+      ...effectRules,
       ...frontendRules,
       "effecttsgo/catch-all-tag-dispatch-to-catch-tag": "error",
       "effecttsgo/catch-if-tag-to-catch-tag": "error",
@@ -48,9 +56,9 @@ export default defineConfig({
       // Branding every Schema class adds ceremony without a starter use case.
       "effecttsgo/schema-class-missing-brand": "off",
       "typescript/consistent-type-imports": "error",
-      "typescript/no-base-to-string": "warn",
-      "typescript/no-floating-promises": "warn",
-      "typescript/no-misused-spread": "warn",
+      "typescript/no-base-to-string": "error",
+      "typescript/no-floating-promises": "error",
+      "typescript/no-misused-spread": "error",
       "typescript/no-unsafe-type-assertion": "error",
       "oxc/no-accumulating-spread": "error",
       "import/no-unassigned-import": "off",

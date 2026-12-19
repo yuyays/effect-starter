@@ -8,7 +8,7 @@
 export const frontendPlugins = ["react", "jsx-a11y"];
 
 export const frontendRules = {
-  "react/exhaustive-deps": "warn",
+  "react/exhaustive-deps": "error",
   "react/rules-of-hooks": "error",
   "react/react-in-jsx-scope": "off",
   "react/purity": "error",
