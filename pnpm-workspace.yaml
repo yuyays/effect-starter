@@ -26,7 +26,7 @@ allowBuilds:
   msgpackr-extract: true
 overrides:
   "vite@*": "catalog:"
-  "vitest@*": 5.1.2
+  "vitest@*": "5.1.2"
 
 # Allow the Vite+ core version used by the catalog alias.
 peerDependencyRules:

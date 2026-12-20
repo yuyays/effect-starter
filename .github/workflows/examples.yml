@@ -4,6 +4,8 @@
 name: Examples
 
 on:
+  # Lets the Align Vite+ workflow rerun the examples after it pushes.
+  workflow_dispatch:
   # Examples need the shared catalogs and the API's tsconfig, and nothing else here
   # depends on them, so unrelated pull requests skip the PostgreSQL service.
   pull_request:

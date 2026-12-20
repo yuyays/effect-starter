@@ -6,6 +6,8 @@ on:
       ref:
         required: true
         type: string
+  # Lets a workflow rerun CI after its own GITHUB_TOKEN push, which starts no workflows.
+  workflow_dispatch:
   pull_request:
   push:
     branches: [main]

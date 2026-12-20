@@ -1,0 +1,52 @@
+name: Align Vite+
+
+# Dependabot bumps vite-plus without the `vite` npm: alias and Vitest pins it needs
+# (https://viteplus.dev/guide/upgrade-project#dependency-bots). This pushes the matching
+# pnpm-workspace.yaml entries and lockfile onto its vite-toolchain PRs.
+on:
+  pull_request:
+    branches: [main]
+    paths: [pnpm-workspace.yaml]
+
+concurrency:
+  group: align-vite-plus-${{ github.head_ref }}
+  cancel-in-progress: true
+
+jobs:
+  align:
+    if: github.actor == 'dependabot[bot]' && startsWith(github.head_ref, 'dependabot/npm_and_yarn/vite-toolchain-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      # GitHub starts no workflows for a GITHUB_TOKEN push, so the last step
+      # starts CI on the fix itself (dispatch is exempt from that rule).
+      actions: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.head_ref }}
+      - uses: pnpm/action-setup@v6
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Align pnpm-workspace.yaml with vite-plus
+        run: node .github/scripts/align-vite-plus.mjs
+      # --lockfile-only resolves without running install scripts or git hooks.
+      - name: Update the lockfile
+        run: pnpm install --lockfile-only
+      - name: Push the alignment and rerun CI
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then
+            echo "Already aligned."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --all --message "fix(deps): align vite and vitest with vite-plus"
+          git push
+          for workflow in ci.yml examples.yml generated-projects.yml; do
+            gh workflow run "$workflow" --ref "$GITHUB_HEAD_REF"
+          done
