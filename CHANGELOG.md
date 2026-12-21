@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.2
+
+- Updated the starter to Vite+ 1.10.0, Effect 4.2.1, and the Effect TypeScript patcher 0.78.0.
+- Updated the React compiler's Vite plugin to 6.3.1, which restores HMR under Vite's
+  `server.fs.strict: 'extended'`.
+- Every package now reads its Effect diagnostics from one shared `tsconfig.effect.json`, so the web
+  app and contracts get the same strict checks as the API.
+- Lint reports every enabled rule as an error. Rules that were warnings, including the Effect
+  preset's diagnostics and `react/exhaustive-deps`, now fail `pnpm lint`.
+
 ## 0.5.1
 
 - Updated the starter to Vite+ 1.8.0, with matching Vitest 5.1.1 and Vite core versions.
