@@ -32,7 +32,7 @@
     "test:generated": "node packages/create-effect-starter/build-template.js && node packages/create-effect-starter/verify-generated.js"
   },
   "devDependencies": {
-    "@effect/tsgo": "0.78.0",
+    "@effect/tsgo": "0.79.0",
     "typescript": "7.1.2",
     "vite-plus": "catalog:"
   },
