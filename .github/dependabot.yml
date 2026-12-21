@@ -13,9 +13,11 @@ updates:
     groups:
       # Effect's patcher and Oxlint plugins must support Vite+'s bundled Oxlint.
       # Keep this before the broader @effect/* and libraries groups.
+      # TypeScript is here because `effect-tsgo patch` accepts only listed versions.
       vite-toolchain:
         patterns:
           - "@effect/tsgo"
+          - typescript
           - "@oxlint/*"
           - vite-plus
           - vite
