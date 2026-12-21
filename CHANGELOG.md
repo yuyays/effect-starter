@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.3
+
+- Updated the starter to TypeScript 7.1.2, Vite+ 1.11.1, and the Effect TypeScript patcher 0.79.0.
+- Vite+ 1.11.1 bundles Oxlint 1.98.0. Its `no-unused-private-class-members` rule reports a private
+  member as unused when it is only read through `this` inside a non-arrow function, such as
+  `Effect.gen({ self: this }, function* () { ... })`
+  ([oxc-project/oxc#31538](https://github.com/oxc-project/oxc/issues/31538)). If your project hits
+  this, turn the rule off in `vite.config.ts` until a fixed Oxlint ships.
+
 ## 0.5.2
 
 - Updated the starter to Vite+ 1.10.0, Effect 4.2.1, and the Effect TypeScript patcher 0.78.0.
