@@ -25,6 +25,7 @@
     "browser:install": "vp run --filter \"@effect-starter/*\" browser:install",
     "lint": "vp lint .",
     "format:check": "vp fmt . --check",
+    "check": "vp run lint && vp run format:check && vp run typecheck",
     "prepare": "effect-tsgo patch --typescript --oxlint --tsrs",
     "db:generate": "vp run @effect-starter/api#db:generate",
     "db:migrate": "vp run @effect-starter/api#db:migrate",

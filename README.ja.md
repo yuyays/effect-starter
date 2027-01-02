@@ -60,10 +60,11 @@ API は Effect の設定プロバイダーで `.env` を読み込み、環境変
 | Lint                   | `pnpm lint`         | `bun lint`         |
 | フォーマットを確認     | `pnpm format:check` | `bun format:check` |
 | 型チェック             | `pnpm typecheck`    | `bun typecheck`    |
+| すべての静的チェック   | `pnpm check`        | `bun run check`    |
 | テスト                 | `pnpm test`         | `bun run test`     |
 | 本番用ビルド           | `pnpm build`        | `bun run build`    |
 
-Bun の `test` と `build` は組み込みコマンドと名前が重なるため、スクリプトを実行するには `run` が必要です。
+Bun の `test`、`build`、`check` は組み込みコマンドと名前が重なるため、スクリプトを実行するには `run` が必要です。
 Vite+ をグローバルにインストールしている場合は、`vp run <スクリプト名>` でも同じスクリプトを実行できます。
 `vp lint` や `vp check` を直接実行すると、Effect のルールを事前に準備しないため、違反を見逃す可能性があります。
 デプロイ方法やフレームワーク固有の注意点は、生成されたアプリの README を参照してください。

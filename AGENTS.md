@@ -7,7 +7,7 @@
 - Close resources and stop background tasks when the service or operation that started
   them ends. Report failures and pass cancellation signals to SDKs that accept them.
 
-Run `pnpm lint`, `pnpm typecheck`, `pnpm test`, and `pnpm test:browser` where it exists
+Run `pnpm check`, `pnpm test`, and `pnpm test:browser` where it exists
 (or Bun equivalents) before finishing.
 Name API tests that open real sockets or processes `*.integration.test.ts`.
 

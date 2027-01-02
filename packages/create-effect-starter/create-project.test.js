@@ -73,6 +73,7 @@ void test("CLI generates a renamed project without generator artifacts", async (
     manifest.scripts.typecheck,
     /vp run --cache --concurrency-limit 4 --filter "@my-app\/\*" typecheck/,
   );
+  assert.equal(manifest.scripts.check, "vp run lint && vp run format:check && vp run typecheck");
   for (const [location, name] of [
     ["apps/api", "api"],
     ["apps/web", "web"],
@@ -215,8 +216,8 @@ void test("Bun CLI emits Bun configuration, instructions, and CI", async (t) => 
   assert.ok(!files.some((file) => file.startsWith("pnpm")));
   assert.match(await readFile(join(project, "bunfig.toml"), "utf8"), /minimumReleaseAge = 86400/);
   const readme = await readFile(join(project, "README.md"), "utf8");
-  // Bun runs scripts without `run`, except where its test runner and bundler win.
-  assert.match(readme, /^bun typecheck$/m);
+  // Bun runs scripts without `run`, except where a built-in command takes precedence.
+  assert.match(readme, /^bun run check$/m);
   assert.match(readme, /^bun run test$/m);
   assert.match(readme, /^bun run build$/m);
   assert.ok(!/^bun (test|build)$/m.test(readme));

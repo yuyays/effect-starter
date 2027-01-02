@@ -12,7 +12,7 @@ export const packageManagers = {
   bun: {
     version: bunVersion,
     checksNote:
-      "`bun test` and `bun build` start Bun's own test runner and bundler, so keep `run` for\nthose two. `bun check` is Bun's type checker and skips the Effect rules; use `bun typecheck`.\n\n",
+      "`bun test` and `bun build` start Bun's own test runner and bundler, so keep `run` for\nthose two. `bun check` is Bun's own type checker, so use `bun run check` for the project's\nlint, format, and typecheck checks; `bun typecheck` checks types only.\n\n",
     lockfileNote:
       "The first `bun install` creates `bun.lock`. Commit it before pushing so CI can use frozen installs.",
   },
@@ -49,7 +49,7 @@ function bunWorkflow(workflow, version) {
 
 // Bun runs package scripts without `run`, except where a built-in command
 // (its test runner and bundler) takes precedence over the script.
-const bunBuiltins = new Set(["test", "build"]);
+const bunBuiltins = new Set(["test", "build", "check"]);
 
 export function scriptCommand(packageManager, script) {
   return packageManager === "bun" && bunBuiltins.has(script)

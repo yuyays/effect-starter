@@ -24,9 +24,7 @@ values, and file read errors still fail startup. Restart the API after editing `
 ## Verify changes
 
 ```sh
-{{RUN}} lint
-{{RUN}} format:check
-{{RUN}} typecheck
+{{RUN}} check
 {{RUN}} test
 {{RUN}} build
 ```
