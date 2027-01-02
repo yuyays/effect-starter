@@ -1,4 +1,4 @@
-import { recommended as effectRecommended } from "@effect/tsgo/oxlint-presets";
+import { strict as effectRules } from "@effect/tsgo/oxlint-presets";
 import { defineConfig } from "vite-plus";
 import { frontendPlugins, frontendRules } from "./tools/lint/frontend.ts";
 import {
@@ -19,14 +19,6 @@ const agentDirectories = [
 
 const testFiles = ["**/*.test.*", "**/*.spec.*"];
 
-// The Effect preset reports most diagnostics as warnings. This repo has no warning level.
-const effectRules = Object.fromEntries(
-  Object.entries(effectRecommended.rules).map(([rule, level]) => [
-    rule,
-    level === "warn" ? "error" : level,
-  ]),
-);
-
 export default defineConfig({
   lint: {
     options: {
@@ -46,7 +38,7 @@ export default defineConfig({
       "./tools/oxlint/anti-slop/effect/index.ts",
     ],
     rules: {
-      ...effectRules,
+      ...effectRules.rules,
       ...frontendRules,
       "effecttsgo/catch-all-tag-dispatch-to-catch-tag": "error",
       "effecttsgo/catch-if-tag-to-catch-tag": "error",

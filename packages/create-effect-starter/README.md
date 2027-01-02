@@ -191,7 +191,8 @@ directory keyed on `bun.lock`.
 `vp check` combines formatting and linting, but it only runs TypeScript type
 checks when `lint.options.typeCheck` is enabled. Keep separate `lint`,
 `format:check`, and `typecheck` steps rather than replacing them with
-`vp check` in CI.
+`vp check` in CI. The root `pnpm check` script runs those three commands
+together for local convenience; CI keeps them as separate steps.
 
 ## Publish a GitHub Release
 

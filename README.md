@@ -63,12 +63,13 @@ Then run:
 | Lint               | `pnpm lint`         | `bun lint`         |
 | Formatting         | `pnpm format:check` | `bun format:check` |
 | Types              | `pnpm typecheck`    | `bun typecheck`    |
+| All static checks  | `pnpm check`        | `bun run check`    |
 | Tests              | `pnpm test`         | `bun run test`     |
 | Production build   | `pnpm build`        | `bun run build`    |
 
-Bun keeps `run` for `test` and `build`, whose built-in commands would otherwise
-replace the scripts. With Vite+ installed globally, `vp run <script>` runs the
-same scripts. Plain `vp lint` or `vp check` doesn't prepare the Effect rules
+Bun keeps `run` for `test`, `build`, and `check`, whose built-in commands would
+otherwise replace the scripts. With Vite+ installed globally, `vp run <script>`
+runs the same scripts. Plain `vp lint` or `vp check` doesn't prepare the Effect rules
 first, so it can miss them. Your generated README covers deployment and
 framework notes.
 
