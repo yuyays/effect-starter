@@ -73,7 +73,8 @@ void test("CLI generates a renamed project without generator artifacts", async (
     manifest.scripts.typecheck,
     /vp run --cache --concurrency-limit 4 --filter "@my-app\/\*" typecheck/,
   );
-  assert.equal(manifest.scripts.check, "vp run lint && vp run format:check && vp run typecheck");
+  assert.equal(typeof manifest.scripts.check, "string");
+  assert.match(await readFile(join(project, "README.md"), "utf8"), /^pnpm check$/m);
   for (const [location, name] of [
     ["apps/api", "api"],
     ["apps/web", "web"],

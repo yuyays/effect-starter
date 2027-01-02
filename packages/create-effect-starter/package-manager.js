@@ -48,7 +48,7 @@ function bunWorkflow(workflow, version) {
 }
 
 // Bun runs package scripts without `run`, except where a built-in command
-// (its test runner and bundler) takes precedence over the script.
+// (its test runner, bundler, or type checker) takes precedence over the script.
 const bunBuiltins = new Set(["test", "build", "check"]);
 
 export function scriptCommand(packageManager, script) {
